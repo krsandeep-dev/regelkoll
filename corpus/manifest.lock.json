@@ -1,0 +1,172 @@
+{
+  "nibe-f2120-ihb-en-2214-1": {
+    "bytes": 4302221,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "d92d4330189d6be04231245b4912c63758cf12b9cd55b007117bf0e9b645dbfe",
+    "source": "inbox"
+  },
+  "nibe-f2120-ihb-sv-1951-5": {
+    "bytes": 5379226,
+    "fetched_at": "2026-11-29T12:49:25+00:00",
+    "final_url": "https://assetstore.nibe.se/hcms/v2.4/entity/document/25765/storage/MDI1NzY1LzAvbWFzdGVyLy8vNDk2MjI3OTc1",
+    "sha256": "da5976b902f6a280cb09f0bef3c4e823569703e699bfb0b38c8c94de677192e5",
+    "source": "url"
+  },
+  "nibe-f2120-ihb-sv-2014-1": {
+    "bytes": 5795779,
+    "fetched_at": "2026-11-29T12:49:29+00:00",
+    "final_url": "https://assetstore.nibe.se/hcms/v2.4/entity/document/27583/storage/MDI3NTgzLzAvbWFzdGVyLy8vNDk2NzYyNzU2",
+    "sha256": "2ee53478a4a3f8e4e8afc352bb3ff2c4cdae7a86a051c8f96d905affb233efc7",
+    "source": "url"
+  },
+  "nibe-f2120-ihb-sv-2214-1": {
+    "bytes": 4288922,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "1f25f1c91aad68a955b76198ff5eaba33c995bc61b9245c3f121ece6ae303ac6",
+    "source": "inbox"
+  },
+  "nibe-f2120-uhb-en-2214-1": {
+    "bytes": 1043854,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "fa33dd33183e041b95a6c7ad82d9b198e81ce05e9583a98b0ebc43f656862dac",
+    "source": "inbox"
+  },
+  "nibe-f2120-uhb-sv-2214-1": {
+    "bytes": 1047997,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "157033254e3c0da2166110b4d936c49831eca721fdfd46dd2e2d96f3382af9a4",
+    "source": "inbox"
+  },
+  "nibe-s1155-25-ihb-en-2425-2": {
+    "bytes": 7968889,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "d4940eb80f8097e33660586688d8e0fef47466449fd2eb064606e3e32392c3e9",
+    "source": "inbox"
+  },
+  "nibe-s1155-25-ihb-sv-2425-2": {
+    "bytes": 8947527,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "6e93c7290209c3aa7b5df9988c5522254901c8be098bb5bd170ecae004626d83",
+    "source": "inbox"
+  },
+  "nibe-s1155-s1255-uhb-en-2150-1": {
+    "bytes": 2237938,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "723b3f8e3ee2c8099a1fa643b49ea2f10d82f52d5b15c8a870deb760babb1b59",
+    "source": "inbox"
+  },
+  "nibe-s1155-s1255-uhb-sv-2150-1": {
+    "bytes": 2262298,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "d0602a485d7e2a2e40b53d5bb326aba1e4d0960adaf5a7bc44aae24591da6218",
+    "source": "inbox"
+  },
+  "nibe-s1155-uhb-en-2425-2": {
+    "bytes": 2574277,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "8cc0dabdfa5ce214d148e7605938f6cd468467725d25495e64cf8a2af1ae7195",
+    "source": "inbox"
+  },
+  "nibe-s1155-uhb-sv-2425-2": {
+    "bytes": 2573344,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "ccfbd30020d4f91b994bc731df2221233719ddabfa046a2cec1cc12a0c0b99d0",
+    "source": "inbox"
+  },
+  "nibe-s1156-s1256-uhb-en-2246-1": {
+    "bytes": 2132975,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "01761d5f7c3bc3668d9609902cb7e564818ea4e0e7c6aa2762e9633958dabf77",
+    "source": "inbox"
+  },
+  "nibe-s1156-s1256-uhb-sv-2246-1": {
+    "bytes": 2132814,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "c05f689f77069b00af956aec517cb0d48be7649224189634625459fadfa4c75d",
+    "source": "inbox"
+  },
+  "nibe-s1256-ihb-en-2545-2": {
+    "bytes": 13494318,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "47cd89c2723755cf1bc144e8749521a0527001d7eee0decce7d79e8101c2a38a",
+    "source": "inbox"
+  },
+  "nibe-s1256-ihb-sv-2545-2": {
+    "bytes": 13421324,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "c1c4d82ac62f1ec86f16d4d4f5f069c7c71d9d7afb6e9798257a6f91352f8798",
+    "source": "inbox"
+  },
+  "nibe-s1256-sit-multi-2425-8": {
+    "bytes": 12067933,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "7cc691b9ba64a4bec9f4a4e10a854bed44e60e373c5aaf79d9336abe8c324614",
+    "source": "inbox"
+  },
+  "nibe-s735-1x230v-ihb-en-2647-3": {
+    "bytes": 5882451,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "6b3da9923cf9f4acff686a259509f0139e2b0f46cfcbc042e7d34f06c638731e",
+    "source": "inbox"
+  },
+  "nibe-s735-copper-enamel-ihb-sv-2647-4": {
+    "bytes": 5779842,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "3ec34c8336455f4ac875c4f35f96972af8d1b41ab6b8de29953e046680d98d37",
+    "source": "inbox"
+  },
+  "nibe-s735-stainless-ihb-en-2647-4": {
+    "bytes": 6243968,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "786861d3e8b0ae082a1a04edeb9287649317cf60a7de05e1de972eb09c68064b",
+    "source": "inbox"
+  },
+  "nibe-s735-stainless-ihb-sv-2647-4": {
+    "bytes": 6239517,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "d37b32fb63f2ac82c11e677f1a458c426bc1b1edbc35c9bfeb77c43ca45e09fa",
+    "source": "inbox"
+  },
+  "nibe-s735-uhb-en-2550-1": {
+    "bytes": 1008683,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "53c5b55e2b7921aaf1016a9d03e04a99e0da1ca408d308d9c0ece9657b8b4d21",
+    "source": "inbox"
+  },
+  "nibe-s735-uhb-sv-2446-4": {
+    "bytes": 1842998,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "dad834374129c42c41ee96e25482c32cb137a0dbe3271e0acecdace72644db63",
+    "source": "inbox"
+  },
+  "nibe-vvm-s320-copper-ihb-sv-2327-1": {
+    "bytes": 5197253,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "75945ace993b3185b2d5031adcd17c8c93eab54f6928e8ff3b3452cd2265e393",
+    "source": "inbox"
+  },
+  "nibe-vvm-s320-ihb-en-2327-1": {
+    "bytes": 5796228,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "11b53d5370e6fcacd162063fbf588553459ae68655ebbe41d435498ad4ff7c83",
+    "source": "inbox"
+  },
+  "nibe-vvm-s320-ihb-sv-2327-1": {
+    "bytes": 5772363,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "65b371513ee55c43245464aea3fcaa31ef12128aad7d33bf379831416f12f23d",
+    "source": "inbox"
+  },
+  "nibe-vvm-s320-uhb-en-2208-1": {
+    "bytes": 712399,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "463adaa9466e840874741236e0c392e1266597ce01fe3e0eacf2ed73a6d57e1d",
+    "source": "inbox"
+  },
+  "nibe-vvm-s320-uhb-sv-2208-1": {
+    "bytes": 714455,
+    "fetched_at": "2026-11-29T13:17:57+00:00",
+    "sha256": "2b851ce0f0bfb4aca9411ed7ab04f278b711bd558413e2f2ce590a1fed4ff46d",
+    "source": "inbox"
+  }
+}

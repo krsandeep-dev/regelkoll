@@ -1,0 +1,341 @@
+- id: nibe-s1256-sit-multi-2425-8  # <brand>-<product>[-<variant>]-<doctype>-<lang>-<revision>
+  work: nibe-s1256-sit               # one manual: every language, revision and variant
+  brand: nibe
+  product: [S1256, S1156, S1255, S1155, S735, S2125, F2120, F1255, F1155, F1253, F1153, F1355, F750, F730, F1250, F1150]  # always a list
+  doc_type: service_instruction      # installation_manual | user_manual | service_instruction
+  audience: installer                # installer | homeowner
+  language: multi                    # en | sv | multi
+  revision: "2425-8"
+  doc_code: SIT EN 2425-8 431292
+  url: "https://professional.nibe.eu/document/Service%20instruction%20(SIT)/431292-8.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1156-s1256-uhb-sv-2246-1   # <brand>-<product>[-<variant>]-<doctype>-<lang>-<revision>
+  work: nibe-s1156-s1256-uhb               # one manual: every language, revision and variant
+  brand: nibe
+  product: [S1156, S1256]                   # always a list
+  doc_type: user_manual      # installation_manual | user_manual | service_instruction
+  audience: homeowner                # installer | homeowner
+  language: sv                       # en | sv | multi
+  revision: "2246-1"
+  doc_code: "UHB SV 2246-1 531692"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/531692-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1156-s1256-uhb-en-2246-1   # <brand>-<product>[-<variant>]-<doctype>-<lang>-<revision>
+  work: nibe-s1156-s1256-uhb               # one manual: every language, revision and variant
+  brand: nibe
+  product: [S1156, S1256]                   # always a list
+  doc_type: user_manual      # installation_manual | user_manual | service_instruction
+  audience: homeowner                # installer | homeowner
+  language: en                       # en | sv | multi
+  revision: "2246-1"
+  doc_code: "UHB EN 2246-1 531696"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/531696-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-uhb-sv-2446-4
+  work: nibe-s735-uhb
+  brand: nibe
+  product: [S735]
+  doc_type: user_manual
+  audience: homeowner
+  language: sv
+  revision: "2446-4"
+  doc_code: "UHB SV 2446-4 531812"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/531812-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-s1255-uhb-sv-2150-1
+  work: nibe-s1155-s1255-uhb
+  brand: nibe
+  product: [S1155, S1255]
+  doc_type: user_manual
+  audience: homeowner
+  language: sv
+  revision: "2150-1"
+  doc_code: "UHB SV 2150-1 631764"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/631764-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-s1255-uhb-en-2150-1
+  work: nibe-s1155-s1255-uhb
+  brand: nibe
+  product: [S1155, S1255]
+  doc_type: user_manual
+  audience: homeowner
+  language: en
+  revision: "2150-1"
+  doc_code: "UHB EN 2150-1 631773"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/631773-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-vvm-s320-ihb-en-2327-1
+  work: nibe-vvm-s320-ihb
+  brand: nibe
+  product: [VVM S320]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2327-1"
+  doc_code: "IHB EN 2327-1 631794"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/631794-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-vvm-s320-ihb-sv-2327-1
+  work: nibe-vvm-s320-ihb
+  brand: nibe
+  product: [VVM S320]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2327-1"
+  doc_code: "IHB SV 2327-1 631796"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/631796-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-vvm-s320-copper-ihb-sv-2327-1
+  work: nibe-vvm-s320-ihb
+  variant: copper
+  brand: nibe
+  product: [VVM S320]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2327-1"
+  doc_code: "IHB SV 2327-1 631810"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/631810-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-vvm-s320-uhb-sv-2208-1
+  work: nibe-vvm-s320-uhb
+  brand: nibe
+  product: [VVM S320]
+  doc_type: user_manual
+  audience: homeowner
+  language: sv
+  revision: "2208-1"
+  doc_code: "UHB SV 2208-1 631831"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/631831-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-vvm-s320-uhb-en-2208-1
+  work: nibe-vvm-s320-uhb
+  brand: nibe
+  product: [VVM S320]
+  doc_type: user_manual
+  audience: homeowner
+  language: en
+  revision: "2208-1"
+  doc_code: "UHB EN 2208-1 631832"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/631832-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-ihb-sv-1951-5
+  work: nibe-f2120-ihb
+  brand: nibe
+  product: [F2120-8, F2120-12, F2120-16, F2120-20]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "1951-5"
+  doc_code: "IHB SV 1951-5 331419"
+  url: "https://assetstore.nibe.se/hcms/v2.4/entity/document/25765/storage/MDI1NzY1LzAvbWFzdGVyLy8vNDk2MjI3OTc1"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-ihb-sv-2014-1
+  work: nibe-f2120-ihb
+  brand: nibe
+  product: [F2120-8, F2120-12, F2120-16, F2120-20]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2014-1"
+  doc_code: "IHB SV 2014-1 531777"
+  url: "https://assetstore.nibe.se/hcms/v2.4/entity/document/27583/storage/MDI3NTgzLzAvbWFzdGVyLy8vNDk2NzYyNzU2"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-ihb-sv-2214-1
+  work: nibe-f2120-ihb
+  brand: nibe
+  product: [F2120]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2214-1"
+  doc_code: "IHB SV 2214-1 631970"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/631970-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-ihb-en-2214-1
+  work: nibe-f2120-ihb
+  brand: nibe
+  product: [F2120]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2214-1"
+  doc_code: "IHB EN 2214-1 631982"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/631982-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-uhb-en-2214-1
+  work: nibe-f2120-uhb
+  brand: nibe
+  product: [F2120]
+  doc_type: user_manual
+  audience: homeowner
+  language: en
+  revision: "2214-1"
+  doc_code: "UHB EN 2214-1 631997"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/631997-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-f2120-uhb-sv-2214-1
+  work: nibe-f2120-uhb
+  brand: nibe
+  product: [F2120]
+  doc_type: user_manual
+  audience: homeowner
+  language: sv
+  revision: "2214-1"
+  doc_code: "UHB SV 2214-1 731006"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/731006-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-25-ihb-sv-2425-2
+  work: nibe-s1155-25-ihb
+  brand: nibe
+  product: [S1155-25]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2425-2"
+  doc_code: "IHB SV 2425-2 731869"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/731869-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-25-ihb-en-2425-2
+  work: nibe-s1155-25-ihb
+  brand: nibe
+  product: [S1155-25]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2425-2"
+  doc_code: "IHB EN 2425-2 731887"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/731887-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-uhb-sv-2425-2
+  work: nibe-s1155-uhb
+  brand: nibe
+  product: [S1155]
+  doc_type: user_manual
+  audience: homeowner
+  language: sv
+  revision: "2425-2"
+  doc_code: "UHB SV 2425-2 731904"
+  url: "https://professional.nibe.eu/document/Anv%C3%A4ndarhandbok/731904-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1155-uhb-en-2425-2
+  work: nibe-s1155-uhb
+  brand: nibe
+  product: [S1155]
+  doc_type: user_manual
+  audience: homeowner
+  language: en
+  revision: "2425-2"
+  doc_code: "UHB EN 2425-2 731908"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/731908-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-copper-enamel-ihb-sv-2647-4
+  work: nibe-s735-ihb
+  variant: copper-enamel
+  brand: nibe
+  product: [S735]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2647-4"
+  doc_code: "IHB SV 2647-4 731996"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/731996-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-stainless-ihb-sv-2647-4
+  work: nibe-s735-ihb
+  variant: stainless
+  brand: nibe
+  product: [S735]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2647-4"
+  doc_code: "IHB SV 2647-4 731997"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/731997-4.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1256-ihb-en-2545-2
+  work: nibe-s1256-ihb
+  brand: nibe
+  product: [S1256]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2545-2"
+  doc_code: "IHB EN 2545-2 931017"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/931017-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s1256-ihb-sv-2545-2
+  work: nibe-s1256-ihb
+  brand: nibe
+  product: [S1256]
+  doc_type: installation_manual
+  audience: installer
+  language: sv
+  revision: "2545-2"
+  doc_code: "IHB SV 2545-2 931031"
+  url: "https://professional.nibe.eu/document/Installat%C3%B6rshandbok/931031-2.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-1x230v-ihb-en-2647-3
+  work: nibe-s735-ihb
+  variant: 1x230v
+  brand: nibe
+  product: [S735]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2647-3"
+  doc_code: "IHB EN 2647-3 931191"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/931191-3.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-uhb-en-2550-1
+  work: nibe-s735-uhb
+  brand: nibe
+  product: [S735]
+  doc_type: user_manual
+  audience: homeowner
+  language: en
+  revision: "2550-1"
+  doc_code: "UHB EN 2550-1 931192"
+  url: "https://professional.nibe.eu/document/User%20manual%20(UHB)/931192-1.pdf"
+  licence: "© NIBE. Local study only."
+
+- id: nibe-s735-stainless-ihb-en-2647-4
+  work: nibe-s735-ihb
+  variant: stainless
+  brand: nibe
+  product: [S735]
+  doc_type: installation_manual
+  audience: installer
+  language: en
+  revision: "2647-4"
+  doc_code: "IHB EN 2647-4 M13212"
+  url: "https://professional.nibe.eu/document/Installer%20manual%20(IHB)/M13212-4.pdf"
+  licence: "© NIBE. Local study only."
+

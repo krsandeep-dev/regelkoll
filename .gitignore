@@ -16,4 +16,5 @@ CLAUDE.md
 
 
 # Project dir
-corpus/
+corpus/raw
+corpus/inbox
