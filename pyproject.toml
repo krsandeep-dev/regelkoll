@@ -1,0 +1,33 @@
+[project]
+name = "regelkoll"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sandeep Kumar", email = "krsandeep1292@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.0",
+    "httpx2>=2.16.2",
+    "mlflow>=3.18.0",
+    "openai>=3.58.0",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "pypdf>=7.1.1",
+    "pyyaml>=6.0.4",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+regelkoll = "regelkoll:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
